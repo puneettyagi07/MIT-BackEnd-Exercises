@@ -42,3 +42,5 @@ let employee = [
     experience : "7"
 }
 ];
+
+export default employee
